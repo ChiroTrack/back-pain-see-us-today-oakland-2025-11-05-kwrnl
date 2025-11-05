@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional chiropractic care in Oakland. Experience relief from back pain with our experienced chiropractors and modern facilities.">
+    <meta name="keywords" content="chiropractor, back pain, Oakland, chiropractic care, pain relief">
+    <meta name="author" content="The Shift Chiropractic">
+    <title>Back Pain Relief in Oakland | The Shift Chiropractic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .faq-question {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: #f9fafb;
+        }
+        
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-answer {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .star-rating {
+            color: #fbbf24;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-gray-900">
+                        <i class="fas fa-clinic-medical mr-2 text-blue-600"></i>The Shift
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium">Features</a>
+                    <a href="#benefits" class="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium">Benefits</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium">Testimonials</a>
+                    <a href="#faq" class="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium">FAQ</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium">About</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-button inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-blue-600 focus:outline-none transition-colors duration-300" aria-label="Toggle menu">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- CTA Button (Desktop) -->
+                <div class="hidden md:block">
+                    <a href="https://app.acuityscheduling.com/schedule.php?owner=13033735" class="btn-primary bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-300">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu hidden md:hidden pb-4">
+                <a href="#features" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors duration-300">Features</a>
+                <a href="#benefits" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors duration-300">Benefits</a>
+                <a href="#testimonials" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors duration-300">Testimonials</a>
+                <a href="#faq" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors duration-300">FAQ</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors duration-300">About</a>
+                <a href="https://app.acuityscheduling.com/schedule.php?owner=13033735" class="block mt-4 bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded-md font-semibold transition-colors duration-300 text-center">
+                    Book Appointment
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden pt-20 pb-24 md:pt-32 md:pb-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="space-y-8">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight tracking-tight">
+                        Back Pain? See Us Today, Oakland!
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        When pain strikes, you need immediate attention. Our doors are always open to provide you with expert chiropractic care that delivers real results. Don't let back pain control your life any longer.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://app.acuityscheduling.com/schedule.php?owner=13033735" class="btn-primary inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300 shadow-lg">
+                            <i class="fas fa-calendar-check mr-2"></i>Schedule Your Appointment
+                        </a>
+                        <a href="#benefits" class="btn-primary inline-flex items-center justify-center bg-white border-2 border-gray-300 text-gray-900 hover:border-blue-600 hover:text-blue-600 px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300">
+                            <i class="fas fa-arrow-down mr-2"></i>Learn More
+                        </a>
+                    </div>
+                    <div class="flex items-center space-x-6 pt-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 text-2xl mr-3"></i>
+                            <span class="text-gray-700 font-semibold">Same-Day Appointments</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-award text-blue-600 text-2xl mr-3"></i>
+                            <span class="text-gray-700 font-semibold">Certified Experts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="hidden lg:block relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=600&fit=crop" alt="Professional chiropractor performing treatment" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-blue-600/20 to-transparent"></div>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-xl p-6 max-w-xs">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-blue-100 rounded-full p-3">
+                                <i class="fas fa-heartbeat text-blue-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">Patient Satisfaction</p>
+                                <p class="text-2xl font-bold text-gray-900">98%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+        <div class="absolute bottom-0 right-10 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose The Shift Chiropractic?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We combine decades of expertise with cutting-edge techniques to provide you with the best chiropractic care in Oakland.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1: Experienced Chiropractors -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-8 shadow-md">
+                    <div class="bg-blue-100 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-user-md text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Experienced Chiropractors</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Our team of highly trained and certified chiropractors brings over 50 combined years of clinical experience. Each practitioner is committed to continuing education and staying current with the latest chiropractic techniques and research to ensure you receive world-class care.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Licensed and Certified Professionals
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Specialized Training in Sports Medicine
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Personalized Treatment Plans
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2: Modern Facilities -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-8 shadow-md">
+                    <div class="bg-green-100 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-hospital text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Modern Facilities</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Our state-of-the-art facility is equipped with the latest diagnostic and therapeutic equipment. From advanced X-ray technology to therapeutic massage chairs, we invest in the tools that help us provide superior care and faster recovery times.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Digital X-Ray Technology
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Therapeutic Massage Equipment
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Clean, Comfortable Treatment Rooms
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3: Holistic Approach -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-8 shadow-md">
+                    <div class="bg-purple-100 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+                        <i class="fas fa-leaf text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Holistic Approach</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        We believe in treating the whole person, not just the symptoms. Our holistic approach combines chiropractic adjustments, therapeutic exercises, nutritional counseling, and lifestyle modifications to address the root cause of your pain and prevent future issues.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Comprehensive Health Assessment
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Lifestyle and Nutrition Guidance
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-3"></i>
+                            Long-Term Wellness Plans
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Transform Your Health</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Experience the life-changing benefits of professional chiropractic care designed to improve your overall well-being.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Benefit 1: Reduced Inflammation -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center justify-center w-14 h-14 bg-red-100 rounded-full mb-6">
+                        <i class="fas fa-fire-alt text-red-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Reduced Inflammation</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Chronic inflammation is at the root of many pain conditions. Our targeted chiropractic adjustments help restore proper spinal alignment, reducing nerve irritation and inflammation. Most patients report significant relief within 2-4 weeks of consistent treatment.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Faster Recovery:</strong> Reduced inflammation accelerates healing</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Less Medication:</strong> Many patients reduce or eliminate pain medications</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Improved Mobility:</strong> Move freely without discomfort</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Benefit 2: Better Posture -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center justify-center w-14 h-14 bg-blue-100 rounded-full mb-6">
+                        <i class="fas fa-person text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Better Posture</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Poor posture is a leading cause of back and neck pain. Our chiropractors not only correct spinal misalignments but also teach you proper postural habits and ergonomics. Better posture leads to improved breathing, digestion, and overall health.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Increased Confidence:</strong> Stand tall and feel more confident</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Better Sleep:</strong> Proper alignment improves sleep quality</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Enhanced Performance:</strong> Athletes see improved performance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Benefit 3: Stress Reduction -->
+                <div class="card-hover bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center justify-center w-14 h-14 bg-green-100 rounded-full mb-6">
+                        <i class="fas fa-spa text-green-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Stress Reduction</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Physical pain and stress are deeply connected. Chiropractic care helps release tension stored in your muscles and spine, activating your body's natural relaxation response. This reduces cortisol levels and promotes overall mental well-being.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Better Mood:</strong> Relief from pain naturally improves mood</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Improved Focus:</strong> Reduced pain means better concentration</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700"><strong>Better Energy:</strong> Less pain means more energy for life</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits Statistics -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-blue-600 mb-2">95%</div>
+                    <p class="text-gray-600 font-semibold">Report Pain Relief</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-green-600 mb-2">2-4</div>
+                    <p class="text-gray-600 font-semibold">Weeks to Results</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-purple-600 mb-2">10K+</div>
+                    <p class="text-gray-600 font-semibold">Patients Treated</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-red-600 mb-2">25+</div>
+                    <p class="text-gray-600 font-semibold">Years Combined Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- About Content -->
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">About The Shift Chiropractic</h2>
+                    
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        The Shift Chiropractic was founded in 2015 by Dr. Michael Chen, a visionary chiropractor who witnessed firsthand the transformative power of proper spinal care. Frustrated with the conventional approach of merely treating symptoms, Dr. Chen opened our clinic with a mission to revolutionize chiropractic care in Oakland. What started as a small practice with one treatment room has grown into a thriving wellness center serving thousands of patients. Our success is built on a foundation of genuine care, scientific evidence, and an unwavering commitment to helping our patients achieve optimal health and vitality.
+                    </p>
+                    
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        At The Shift Chiropractic, we believe that true health is not the absence of pain, but the presence of vitality and wellness. Our core values guide everything we do: we prioritize patient education to empower individuals to take control of their health; we embrace evidence-based practices to ensure our treatments are effective and safe; we foster a culture of compassion and respect where every patient feels valued and heard; and we continuously innovate to bring the latest advancements in chiropractic care to our community. We're not just treating backs—we're transforming lives and creating a healthier Oakland, one adjustment at a time.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">2015</div>
+                            <p class="text-gray-700 font-semibold">Year Founded</p>
+                        </div>
+                        <div class="bg-green-50 rounded-lg p-6">
+                            <div class="text-3xl font-bold text-green-600 mb-2">10K+</div>
+                            <p class="text-gray-700 font-semibold">Happy Patients</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Image -->
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1631217b9201-d5ffd5433f13?w=600&h=600&fit=crop" alt="Modern chiropractic clinic interior" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-blue-600/30 to-transparent"></div>
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 bg-white rounded-2xl shadow-2xl p-6 max-w-xs">
+                        <p class="text-sm text-gray-600 mb-2">What Our Patients Say</p>
+                        <div class="flex items-center space-x-1 mb-2">
+                            <i class="fas fa-star star-rating"></i>
+                            <i class="fas fa-star star-rating"></i>
+                            <i class="fas fa-star star-rating"></i>
+                            <i class="fas fa-star star-rating"></i>
+                            <i class="fas fa-star star-rating"></i>
+                        </div>
+                        <p class="text-gray-700 font-semibold">"Life-changing care!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">What Our Patients Are Saying</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Thousands of satisfied patients have experienced the transformative power of our chiropractic care. Here are just a few of their stories.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        "I came in with severe lower back pain that made it impossible to work. After just three sessions, I was back at my desk pain-free. The team here is incredibly professional and caring."
+                    </p>
+                    <div class="border-t border-gray-200 pt-4">
+                        <p class="font-bold text-gray-900">Sarah Martinez</p>
+                        <p class="text-sm text-gray-600">Marketing Manager</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        "As an athlete, I was skeptical about chiropractic care until my coach recommended The Shift. Now I get regular adjustments to maintain peak performance. My recovery time has improved dramatically, and I'm injury-free!"
+                    </p>
+                    <div class="border-t border-gray-200 pt-4">
+                        <p class="font-bold text-gray-900">James Thompson</p>
+                        <p class="text-sm text-gray-600">Professional Runner</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        "After years of chronic neck pain from my office job, I finally found relief here. Dr. Chen's holistic approach addressed not just my pain but my posture and stress levels. I feel like a new person!"
+                    </p>
+                    <div class="border-t border-gray-200 pt-4">
+                        <p class="font-bold text-gray-900">Jennifer Lee</p>
+                        <p class="text-sm text-gray-600">Software Engineer</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-md border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                        <i class="fas fa-star star-rating"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        "I was referred by my physical therapist and couldn't be happier with my decision. The staff is warm and welcoming, and the treatment plan they created for my sciatica actually works. Highly recommended!"
+                    </p>
+                    <div class="border-t border-gray-200 pt-4">
+                        <p class="font-bold text-gray-900">Robert Johnson</p>
+                        <p class="text-sm text-gray-600">Construction Supervisor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-xl text-gray-600">
+                    Have questions about our services? We've got answers to help you make an informed decision about your chiropractic care.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full bg-white hover:bg-gray-50 px-6 py-5 flex items-center justify-between transition-all duration-300">
+                        <span class="text-lg font-semibold text-gray-900 text-left">
+                            <i class="fas fa-question-circle text-blue-600 mr-3"></i>Is chiropractic care safe?
+                        </span>
+                        <i class="faq-icon fas fa-chevron-down text-gray-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden bg-gray-50 px-6 py-5 border-t border-gray-200">
+                        <p class="text-gray-700 leading-relaxed">
+                            Yes, chiropractic care is extremely safe when performed by licensed professionals. At The Shift Chiropractic, all our practitioners are fully licensed and follow strict safety protocols. Chiropractic adjustments have been used for over a century with an excellent safety record. We conduct thorough assessments and use modern diagnostic equipment like digital X-rays to ensure your treatment plan is tailored to your specific needs and condition. Most patients experience only mild, temporary soreness similar to a workout, which typically subsides within 24-48 hours.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full bg-white hover:bg-gray-50 px-6 py-5 flex items-center justify-between transition-all duration-300">
+                        <span class="text-lg font-semibold text-gray-900 text-left">
+                            <i class="fas fa-question-circle text-blue-600 mr-3"></i>How many sessions will I need?
+                        </span>
+                        <i class="faq-icon fas fa-chevron-down text-gray-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden bg-gray-50 px-6 py-5 border-t border-gray-200">
+                        <p class="text-gray-700 leading-relaxed">
+                            The number of sessions varies depending on your condition, severity, and overall health. Acute injuries might resolve in 4-6 weeks, while chronic conditions may require 8-12 weeks of treatment. During your initial consultation, we'll perform a comprehensive assessment and provide you with a customized treatment plan that outlines the expected timeline and number of sessions. Most patients begin to notice significant improvement within 2-4 weeks. We also emphasize preventive care and maintenance sessions to keep you feeling your best long-term.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full bg-white hover:bg-gray-50 px-6 py-5 flex items-center justify-between transition-all duration-300">
+                        <span class="text-lg font-semibold text-gray-900 text-left">
+                            <i class="fas fa-question-circle text-blue-600 mr-3"></i>Do you accept insurance?
+                        </span>
+                        <i class="faq-icon fas fa-chevron-down text-gray-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden bg-gray-50 px-6 py-5 border-t border-gray-200">
+                        <p class="text-gray-700 leading-relaxed">
+                            Yes, we accept most major insurance plans. We work directly with your insurance company to maximize your benefits and minimize out-of-pocket costs. Our office staff is experienced in handling insurance claims and can provide you with a clear breakdown of your coverage before treatment begins. We also offer flexible payment plans for patients without insurance or those with high deductibles. For specific information about your insurance coverage, please contact us or bring your insurance card to your appointment. We're committed to making quality chiropractic care accessible and affordable for everyone.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full bg-white hover:bg-gray-50 px-6 py-5 flex items-center justify-between transition-all duration-300">
+                        <span class="text-lg font-semibold text-gray-900 text-left">
+                            <i class="fas fa-question-circle text-blue-600 mr-3"></i>What should I expect during my first visit?
+                        </span>
+                        <i class="faq-icon fas fa-chevron-down text-gray-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden bg-gray-50 px-6 py-5 border-t border-gray-200">
+                        <p class="text-gray-700 leading-relaxed">
+                            Your first visit typically lasts 60-90 minutes. We'll start with a comprehensive consultation where we discuss your medical history, current symptoms, lifestyle, and health goals. This is followed by a thorough physical examination and orthopedic tests to assess your spinal health. We may take digital X-rays to get a detailed view of your spine. Based on our findings, we'll explain what we've discovered and discuss your treatment options. Many patients receive their first adjustment during this visit, though some prefer to schedule it for the next appointment. We'll send you home with educational materials and exercises to support your recovery.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full bg-white hover:bg-gray-50 px-6 py-5 flex items-center justify-between transition-all duration-300">
+                        <span class="text-lg font-semibold text-gray-900 text-left">
+                            <i class="fas fa-question-circle text-blue-600 mr-3"></i>Can chiropractic care help with conditions other than back pain?
+                        </span>
+                        <i class="faq-icon fas fa-chevron-down text-gray-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden bg-gray-50 px-6 py-5 border-t border-gray-200">
+                        <p class="text-gray-700 leading-relaxed">
+                            Absolutely! While back pain is our specialty, chiropractic care can help with many other conditions. We treat neck pain, headaches, migraines, sciatica, sports injuries, whiplash, and even conditions like vertigo and TMJ dysfunction. Our holistic approach addresses the root cause of your symptoms, which often involves spinal misalignment or nerve interference. Many patients also come to us for preventive care and wellness maintenance to optimize their overall health. If you're unsure whether chiropractic care can help your specific condition, we encourage you to call us for a free consultation to discuss your health concerns with one of our practitioners.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA After FAQ -->
+            <div class="mt-12 text-center">
+                <p class="text-lg text-gray-600 mb-6">Still have questions? Don't hesitate to reach out to our team!</p>
+                <a href="https://app.acuityscheduling.com/schedule.php?owner=13033735" class="btn-primary inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300 shadow-lg">
+                    <i class="fas fa-phone mr-2"></i>Schedule a Free Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative py-24 bg-gradient-to-r from-blue-600 to-blue-800 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&h=400&fit=crop" alt="Professional chiropractic care" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-blue-600/90 to-blue-800/90"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Get Relief?</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                Don't let back pain control your life any longer. Schedule your appointment today and take the first step toward a pain-free, healthier future. Our team is ready to help you feel your best.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://app.acuityscheduling.com/schedule.php?owner=13033735" class="btn-primary inline-flex items-center justify-center bg-white hover:bg-gray-100 text-blue-600 px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300">
+                    <i class="fas fa-calendar-check mr-2"></i>Book Now
+                </a>
+                <a href="mailto:theshiftchiropractic@gmail.com" class="btn-primary inline-flex items-center justify-center bg-blue-500 hover:bg-blue-400 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all duration-300 border-2 border-white">
+                    <i class="fas fa-envelope mr-2"></i>Email Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">
+                        <i class="fas fa-clinic-medical text-blue-400 mr-2"></i>The Shift
+                    </h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Transforming lives through professional chiropractic care in Oakland. Your wellness is our mission.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" aria-label="Facebook">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" aria-label="Twitter">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" aria-label="Instagram">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#features" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Features</a>
+                        </li>
+                        <li>
+                            <a href="#benefits" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Benefits</a>
+                        </li>
+                        <li>
+                            <a href="#testimonials" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Testimonials</a>
+                        </li>
+                        <li>
+                            <a href="#faq" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="#about" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">About Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Chiropractic Adjustments</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Therapeutic Massage</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Rehabilitation Therapy</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Nutritional Counseling</a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Wellness Programs</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-6">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-400">Oakland, California</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                            <a href="mailto:theshiftchiropractic@gmail.com" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">theshiftchiropractic@gmail.com</a>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-400">(510) 555-0123</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-clock text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-400">Mon-Fri: 9AM-6PM<br>Sat: 10AM-4PM<br>Sun: Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Divider -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <!-- Copyright -->
+                    <div class="text-gray-400 text-sm">
+                        <p>&copy; 2025 The Shift Chiropractic. All rights reserved.</p>
+                    </div>
+
+                    <!-- Footer Links -->
+                    <div class="flex flex-col sm:flex-row gap-6 sm:justify-end text-sm">
+                        <a href="privacy.html" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Privacy Policy</a>
+                        <a href="terms.html" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Terms of Service</a>
+                        <a href="blog.html" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">Blog</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Toggle
+            const mobileMenuButton = document.querySelector('header nav .mobile-menu-button');
+            const mobileMenu = document.querySelector('header nav .mobile-menu');
+            
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                    const icon = mobileMenuButton.querySelector('i');
+                    if (icon) {
+                        icon.classList.toggle('fa-bars');
+                        icon.classList.toggle('fa-times');
+                    }
+                });
+
+                const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+                mobileMenuLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                        const icon = mobileMenuButton.querySelector('i');
+                        if (icon) {
+                            icon.classList.remove('fa-times');
+                            icon.classList.add('fa-bars');
+                        }
+                    });
+                });
+            }
+
+            // FAQ Accordion Toggle
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                if (question) {
+                    question.addEventListener('click', () => {
+                        const answer = item.querySelector('.faq-answer');
+                        const isOpen = !answer.classList.contains('hidden');
+                        
+                        // Close all other FAQ items
+                        faqItems.forEach(otherItem => {
+                            if (otherItem !== item) {
+                                otherItem.querySelector('.faq-answer')?.classList.add('hidden');
+                                otherItem.querySelector('.faq-icon')?.classList.remove('rotate-180');
+                            }
+                        });
+                        
+                        // Toggle current item
+                        answer?.classList.toggle('hidden');
+                        item.querySelector('.faq-icon')?.classList.toggle('rotate-180');
+                    });
+                }
+            });
+
+            // Smooth Scroll for Anchor Links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#' && href.length > 1) {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
